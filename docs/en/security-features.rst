@@ -180,7 +180,7 @@ Espressif SoC Security & Crypto Feature Matrix
      -
      - ✓
      - ✓
-     - ✓
+     -
    * - DPA Protection
      -
      -
@@ -200,9 +200,9 @@ Espressif SoC Security & Crypto Feature Matrix
      -
      -
      - ✓
+     - ✓
+     - ✓
      -
-     - ✓
-     - ✓
 
 .. note::
    ✓ indicates the feature is supported in hardware. For documentation and SoC capability details, see the ESP-IDF Security Guide and the respective ``soc_caps.h`` files for each SoC family.
