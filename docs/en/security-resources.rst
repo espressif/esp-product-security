@@ -33,6 +33,94 @@ ESP-IDF Security Vulnerabilities Summary
      - Espressif Advisory
      - Impact
      - Advisory Pointer
+   * - CVE-2026-113783
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-ch63-jxm5-vmvf <https://github.com/espressif/esp-idf/security/advisories/GHSA-ch63-jxm5-vmvf>`_
+   * - CVE-2026-113782
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-c26h-gm53-qg83 <https://github.com/espressif/esp-idf/security/advisories/GHSA-c26h-gm53-qg83>`_
+   * - CVE-2026-113781
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-rjvf-fxv5-x87j <https://github.com/espressif/esp-idf/security/advisories/GHSA-rjvf-fxv5-x87j>`_
+   * - CVE-2026-113780
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-49x8-xqjg-2pjg <https://github.com/espressif/esp-idf/security/advisories/GHSA-49x8-xqjg-2pjg>`_
+   * - CVE-2026-81508
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-xcpr-5mqp-9qvv <https://github.com/espressif/esp-idf/security/advisories/GHSA-xcpr-5mqp-9qvv>`_
+   * - CVE-2026-81507
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-v335-fxwc-rc44 <https://github.com/espressif/esp-idf/security/advisories/GHSA-v335-fxwc-rc44>`_
+   * - CVE-2026-55687
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF (ESP32-P4 SoC only)
+     - `GHSA-v6r2-f6p2-88cj <https://github.com/espressif/esp-idf/security/advisories/GHSA-v6r2-f6p2-88cj>`_
+   * - CVE-2026-46532
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-3pp8-42fh-3j3c <https://github.com/espressif/esp-idf/security/advisories/GHSA-3pp8-42fh-3j3c>`_
+   * - CVE-2026-45542
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-9r76-858f-v6jh <https://github.com/espressif/esp-idf/security/advisories/GHSA-9r76-858f-v6jh>`_
+   * - CVE-2026-45541
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-3j8v-xgrq-5vg8 <https://github.com/espressif/esp-idf/security/advisories/GHSA-3j8v-xgrq-5vg8>`_
+   * - CVE-2026-45329
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-w82j-7q63-7pqm <https://github.com/espressif/esp-idf/security/advisories/GHSA-w82j-7q63-7pqm>`_
+   * - CVE-2026-45328
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-mmgp-73p4-92xp <https://github.com/espressif/esp-idf/security/advisories/GHSA-mmgp-73p4-92xp>`_
+   * - CVE-2026-45160
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-g764-gwc3-75m5 <https://github.com/espressif/esp-idf/security/advisories/GHSA-g764-gwc3-75m5>`_
+   * - CVE-2026-25532
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-m2h2-683f-9mw7 <https://github.com/espressif/esp-idf/security/advisories/GHSA-m2h2-683f-9mw7>`_
+   * - CVE-2026-25508
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-9j5x-rf36-54x9 <https://github.com/espressif/esp-idf/security/advisories/GHSA-9j5x-rf36-54x9>`_
+   * - CVE-2026-25507
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-h7r3-gmg9-xjmg <https://github.com/espressif/esp-idf/security/advisories/GHSA-h7r3-gmg9-xjmg>`_
+   * - CVE-2025-68474
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-43gh-7r4f-qp57 <https://github.com/espressif/esp-idf/security/advisories/GHSA-43gh-7r4f-qp57>`_
+   * - CVE-2025-68473
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-hmjj-rjvv-w8pq <https://github.com/espressif/esp-idf/security/advisories/GHSA-hmjj-rjvv-w8pq>`_
+   * - CVE-2025-66409
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-qhf9-vr2h-jh96 <https://github.com/espressif/esp-idf/security/advisories/GHSA-qhf9-vr2h-jh96>`_
+   * - CVE-2025-65092
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF (ESP32-P4 SoC only)
+     - `GHSA-vcw6-jc3p-4gj8 <https://github.com/espressif/esp-idf/security/advisories/GHSA-vcw6-jc3p-4gj8>`_
+   * - CVE-2025-64342
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF (ESP32 SoC only)
+     - `GHSA-8mg7-9qpg-p92v <https://github.com/espressif/esp-idf/security/advisories/GHSA-8mg7-9qpg-p92v>`_
+   * - CVE-2025-55297
+     - NA (Published on GitHub)
+     - Applicable for ESP-IDF
+     - `GHSA-9w88-r2vm-qfc4 <https://github.com/espressif/esp-idf/security/advisories/GHSA-9w88-r2vm-qfc4>`_
    * - CVE-2025-52471
      - NA (Published on GitHub)
      - Applicable for ESP-IDF

@@ -14,7 +14,7 @@ Espressif SoC Security & Crypto Feature Matrix
 
 .. list-table:: Espressif SoC Security & Crypto Feature Matrix
    :header-rows: 1
-   :widths: 14 6 6 6 6 6 6 6 6 6 6
+   :widths: 16 6 6 6 6 6 6 6 6 6 6 6
 
    * - Feature
      - ESP32
@@ -27,6 +27,7 @@ Espressif SoC Security & Crypto Feature Matrix
      - P4
      - C5
      - C61
+     - S31
    * - AES
      - ✓
      - ✓
@@ -38,7 +39,9 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - SHA
+     - ✓
      - ✓
      - ✓
      - ✓
@@ -60,6 +63,7 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - Secure Boot (RSA)
      - ✓
      - ✓
@@ -71,11 +75,13 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - Secure Boot (ECDSA)
      -
      -
      -
      -
+     - ✓
      - ✓
      - ✓
      - ✓
@@ -93,7 +99,9 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      - ✓
+     - ✓
    * - Flash Encryption
+     - ✓
      - ✓
      - ✓
      - ✓
@@ -115,6 +123,7 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      - ✓
+     - ✓
    * - HMAC
      -
      - ✓
@@ -126,6 +135,7 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - Digital Signature (RSA)
      -
      - ✓
@@ -137,11 +147,13 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - ECC
      -
      -
      -
      -
+     - ✓
      - ✓
      - ✓
      - ✓
@@ -159,12 +171,14 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      - ✓
+     - ✓
    * - APM/TEE
      -
      -
      -
      -
      -
+     - ✓
      - ✓
      - ✓
      - ✓
@@ -181,6 +195,7 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
    * - DPA Protection
      -
      -
@@ -189,7 +204,8 @@ Espressif SoC Security & Crypto Feature Matrix
      -
      - ✓
      - ✓
-     -
+     - ✓
+     - ✓
      - ✓
      - ✓
    * - AES Pseudo-Round Protection
@@ -203,9 +219,16 @@ Espressif SoC Security & Crypto Feature Matrix
      - ✓
      - ✓
      -
+     - ✓
 
 .. note::
-   ✓ indicates the feature is supported in hardware. For documentation and SoC capability details, see the ESP-IDF Security Guide and the respective ``soc_caps.h`` files for each SoC family.
+   ✓ indicates the feature is supported in hardware. For documentation and SoC capability details, see the ESP-IDF Security Guide and the respective ``soc_caps.h`` files for each SoC family. ESP32-S31 is officially supported from ESP-IDF v6.1.1.
+
+.. warning::
+
+   - ECDSA based Secure Boot V2 on ESP32-H2, ESP32-P4, ESP32-C5, ESP32-C61, and ESP32-S31 is affected by `Security Advisory AR2026-006 <https://www.espressif.com/sites/default/files/advisory_downloads/AR2026-006_Security_Advisory_Concerning_ECDSA_Secure_Boot_Issue_in_ESP32-H2_ESP32-C5_ESP32-C61_ESP32-P4_ESP32-S31_EN.pdf>`_: the ROM can accept an invalid signature. This issue will be fixed in the next hardware revision of these SoCs. Until then, ESP-IDF does not offer this scheme by default, see the warning in the `ESP-IDF Secure Boot Guide <https://docs.espressif.com/projects/esp-idf/en/latest/esp32c5/security/secure-boot-v2.html>`__. Use the RSA based scheme where the SoC supports it.
+   - The Key Manager peripheral is present on ESP32-P4, ESP32-C5, and ESP32-S31, but ESP-IDF has disabled support for it on all SoCs in the master branch and in the current release branches (as of v5.5.6 and v6.1.1), so it is not offered as a production feature at this time.
+
 
 Platform Security
 -----------------

@@ -25,7 +25,7 @@ Target SoC Support
      - Available in ESP-IDF v5.5+, PSA-L2 certified
    * - ESP32-H2
      - ✅ Supported
-     - Support will be available in ESP-IDF v6.1+
+     - Available in ESP-IDF v6.1+
    * - ESP32-C5
      - ✅ Supported
      - Available in ESP-IDF v6.0+

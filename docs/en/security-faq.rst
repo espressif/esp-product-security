@@ -50,7 +50,7 @@ A: Use eFuse blocks or secure storage APIs for key storage. Keys stored in eFuse
 
 **Q: Does Espressif provide crypto libraries?**
 
-A: Yes, ESP-IDF includes mbedTLS crypto library with hardware acceleration support. Additional crypto APIs are available for direct hardware crypto accelerator access.
+A: Yes, ESP-IDF includes the Mbed TLS library with hardware acceleration support. Starting with ESP-IDF v6.0, which updates to Mbed TLS v4.x, the PSA Crypto API is the primary cryptography interface. From ESP-IDF v6.1, PSA drivers also give access to keys protected by the ECDSA, HMAC, and RSA Digital Signature peripherals.
 
 Trusted Execution Environment (TEE)
 ------------------------------------

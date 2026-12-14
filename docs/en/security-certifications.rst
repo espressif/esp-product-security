@@ -88,7 +88,7 @@ RED-DA Compliance Support
 
 **EU Radio Equipment Directive Delegated Act (RED-DA)**
 
-*The EU RED Delegated Act establishes mandatory cybersecurity requirements for radio equipment sold in the EU market, with compliance required by August 1, 2025. Espressif provides comprehensive support to help manufacturers achieve RED-DA compliance through platform security features and streamlined documentation processes.*
+*The EU RED Delegated Act establishes mandatory cybersecurity requirements for radio equipment sold in the EU market. These requirements have been mandatory since August 1, 2025, and stay in force until December 11, 2027, when the main obligations of the EU Cyber Resilience Act (CRA) apply and replace them. Espressif provides comprehensive support to help manufacturers achieve RED-DA compliance through platform security features and streamlined documentation processes.*
 
 **Key Compliance Requirements:**
 
@@ -101,6 +101,8 @@ RED-DA Compliance Support
 - **Pre-Certified Firmware Platforms**: ESP-AT, ESP-ZeroCode, and AWS IoT ExpressLink with built-in compliance features
 - **Three Compliance Pathways**: Self-declaration using Espressif templates, consultancy-assisted assessment, or full conformity assessment via approved testing labs
 - **Documentation Templates**: Ready-to-use risk assessment and technical specification templates
+- **RED DA Assessment Tool**: Public web application that automates the self-declaration pathway. It reads the ESP-IDF configuration and SBOM report of a project, pre-fills the security questionnaire, and generates the product risk assessment, EN 18031 compliance mapping, technical specifications, and a Declaration of Conformity template
+- **EN 18031 Reference Assessment**: Espressif has completed an EN 18031-1 and EN 18031-2 assessment for a device-to-cloud implementation based on ESP32-C5-DevKitC-1 and ESP RainMaker. The assessment also applies to ESP32-C3-DevKitC-1 and ESP32-C6-DevKitC-1
 - **Partner Ecosystem**: Collaboration with Brightsight and CyberWhiz for end-to-end compliance support
 - **Hardware Security Foundation**: Secure boot, flash encryption, and cryptographic accelerators aligned with EN 18031 standards
 
@@ -109,6 +111,9 @@ RED-DA Compliance Support
 - `ESP32 RED-DA EN18031 Compliance Guide (Part 1) <https://developer.espressif.com/blog/2025/04/esp32-red-da-en18031-compliance-guide/>`_ - Compliance overview and manufacturer responsibilities
 - `ESP32 RED-DA EN18031 Compliance Guide (Part 2) <https://developer.espressif.com/blog/2025/07/esp32-red-da-en18031-compliance-guide-part2/>`_ - Practical compliance strategies and partner support
 - `Espressif + Brightsight RED-DA Webinar <https://www.youtube.com/watch?v=j-qSfqoy_Wg>`_ - Preparing for RED DA (EN 18031) Compliance
+- `RED DA Assessment Tool <https://red-da-assessment-tool.security.espressif.com>`_ - Generate the self-assessment documentation package for an ESP-IDF based product
+- `RED DA Assessment Tool Overview <https://developer.espressif.com/blog/2026/03/red_da_assessment_tool_overview/>`_ - Step-by-step guide to the tool and the documents it generates
+- `EN 18031 Case Study with ESP32-C5 and ESP RainMaker <https://developer.espressif.com/blog/2026/09/esp32-rainmaker-en18031-case-study/>`_ - How the assessed reference implementation meets the EN 18031 requirements
 
 .. note::
 
