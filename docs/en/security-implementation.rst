@@ -34,6 +34,7 @@ Security-by-Design Workflow
 4. **Hardware Security Configuration**
    
    - Enable Secure Boot (RSA/ECDSA) with appropriate key management
+   - Select the Secure Boot signing scheme that ESP-IDF recommends for the SoC, see the notes in the :ref:`security_features` matrix
    - Configure Flash Encryption for code and data protection
    - Set up eFuse configuration for production devices
    - Implement debug interface protection (JTAG disable/HMAC)
